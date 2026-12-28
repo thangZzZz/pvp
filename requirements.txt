@@ -1,0 +1,13 @@
+torch==2.6.0
+transformers==4.49.0
+accelerate==1.4.0
+tensorboard
+sentencepiece
+jsonlines
+fire
+numpy
+tqdm
+string2string
+cryptography
+datasets
+protobuf
